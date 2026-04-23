@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>File a Claim | Chronos & Multi-Verse Assurance</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .glass-panel {
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #60a5fa, #c084fc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-200 font-sans leading-relaxed">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 border-b border-white/10 bg-slate-950/90 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold tracking-tighter gradient-text">CHRONOS & MULTI-VERSE</div>
+            <div class="hidden md:flex space-x-8 text-sm font-medium uppercase tracking-widest">
+                <a href="index.html" class="hover:text-blue-400 transition">Home</a>
+                <a href="coverage.html" class="hover:text-blue-400 transition">Coverage</a>
+                <a href="claims.html" class="text-blue-400 transition">Claims</a>
+            </div>
+            <button class="md:hidden text-white">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.pexels.com/photos/10980177/pexels-photo-10980177.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" class="w-full h-full object-cover opacity-20 grayscale" alt="Temporal mechanics">
+            <div class="absolute inset-0 bg-gradient-to-b from-slate-950 via-transparent to-slate-950"></div>
+        </div>
+        
+        <div class="relative z-10 max-w-4xl mx-auto px-6 text-center">
+            <h1 class="text-5xl md:text-7xl font-light mb-6">Reality <span class="italic font-serif">Restoration</span></h1>
+            <p class="text-xl text-slate-400 mb-8 max-w-2xl mx-auto">Report a temporal fracture, doppelgänger interference, or dimensional drift. Our adjusters operate across all active timelines simultaneously.</p>
+        </div>
+    </section>
+
+    <!-- Claims Form Section -->
+    <section class="pb-32 px-6">
+        <div class="max-w-4xl mx-auto">
+            <div class="glass-panel p-8 md:p-12 rounded-2xl shadow-2xl">
+                <form action="#" method="POST" class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="space-y-2">
+                        <label class="block text-xs uppercase tracking-widest text-slate-500 font-bold">Policyholder Name</label>
+                        <input type="text" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-4 py-3 focus:border-blue-500 focus:outline-none transition" placeholder="As written in your prime timeline">
+                    </div>
+                    <div class="space-y-2">
+                        <label class="block text-xs uppercase tracking-widest text-slate-500 font-bold">Policy ID (Alpha-Numeric)</label>
+                        <input type="text" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-4 py-3 focus:border-blue-500 focus:outline-none transition" placeholder="e.g. TMP-992-X">
+                    </div>
+                    <div class="space-y-2">
+                        <label class="block text-xs uppercase tracking-widest text-slate-500 font-bold">Incident Type</label>
+                        <select class="w-full bg-slate-900 border border-slate-700 rounded-lg px-4 py-3 focus:border-blue-500 focus:outline-none transition">
+                            <option>Temporal Paradox / Loop</option>
+                            <option>Accidental Doppelgänger Swap</option>
+                            <option>Interdimensional Cargo Loss</option>
+                            <option>Reality Degradation</option>
+                            <option>Unauthorized Time-Travel Fine Reimbursement</option>
+                        </select>
+                    </div>
+                    <div class="space-y-2">
+                        <label class="block text-xs uppercase tracking-widest text-slate-500 font-bold">Timestamp of Incident</label>
+                        <input type="datetime-local" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-4 py-3 focus:border-blue-500 focus:outline-none transition">
+                    </div>
+                    <div class="md:col-span-2 space-y-2">
+                        <label class="block text-xs uppercase tracking-widest text-slate-500 font-bold">Description of Paradox/Event</label>
+                        <textarea rows="5" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-4 py-3 focus:border-blue-500 focus:outline-none transition" placeholder="Please describe the deviations from your baseline reality..."></textarea>
+                    </div>
+                    <div class="md:col-span-2">
+                        <label class="flex items-center space-x-3 cursor-pointer">
+                            <input type="checkbox" class="form-checkbox h-5 w-5 text-blue-500 bg-slate-900 border-slate-700 rounded">
+                            <span class="text-sm text-slate-400 italic">I certify that this claim is being filed by the version of myself currently inhabiting the coverage-eligible dimension.</span>
+                        </label>
+                    </div>
+                    <div class="md:col-span-2 pt-4">
+                        <button type="submit" class="w-full bg-blue-600 hover:bg-blue-500 text-white font-bold py-4 rounded-lg transition-all transform hover:scale-[1.01] active:scale-[0.99] shadow-lg shadow-blue-500/20">
+                            SUBMIT CLAIM TO REALITY CONTROL
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Support Section -->
+    <section class="bg-slate-900/50 py-24 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-12">
+            <div class="text-center">
+                <div class="w-16 h-16 bg-blue-500/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-blue-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold mb-4">Immediate Response</h3>
+                <p class="text-slate-400">Because time is non-linear, our adjusters will have arrived before you even clicked 'Submit'.</p>
+            </div>
+            <div class="text-center">
+                <div class="w-16 h-16 bg-purple-500/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-purple-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold mb-4">Identity Verification</h3>
+                <p class="text-slate-400">We utilize quantum bio-signatures to ensure we are compensating the correct iteration of you.</p>
+            </div>
+            <div class="text-center">
+                <div class="w-16 h-16 bg-pink-500/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-pink-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold mb-4">Global/Multiversal</h3>
+                <p class="text-slate-400">Processing centers located in the Prime Dimension, Nebula-X, and the 4th Century BC.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 py-12 border-t border-white/5 text-center">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="mb-8 font-bold text-lg gradient-text tracking-tighter">CHRONOS & MULTI-VERSE ASSURANCE</div>
+            <div class="flex flex-wrap justify-center gap-6 mb-8 text-slate-500 text-sm uppercase tracking-widest">
+                <a href="index.html" class="hover:text-white transition">Home</a>
+                <a href="coverage.html" class="hover:text-white transition">Coverage</a>
+                <a href="claims.html" class="hover:text-white transition">Claims</a>
+                <a href="#" class="hover:text-white transition">Paradox Legal</a>
+            </div>
+            <p class="text-slate-600 text-xs">© 2024 Chronos & Multi-Verse Assurance Group. All rights reserved across all observable dimensions. Coverage subject to local physics laws.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
